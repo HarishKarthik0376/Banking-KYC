@@ -25,20 +25,15 @@ Our platform streamlines the Video KYC process using HTML, CSS, JS, and Firebase
 - Integrating an AI chatbot to provide real-time assistance and streamline user queries during the KYC process.
 
 ## Team Members
-- Sowmya R (RA2111031010062)
-
 - Harish Karthik.C (RA2111031010081)
 
-- Gayathri R (RA2111029010033)
-
-- Deepak Kailash Balamurugan (RA2111031010095)
+- Sowmya R (RA2111031010062)
 
 - Meenakshi Gayathri S (RA2111029010009)
 
-- Ponsaranya R (RA2111031010082)
 
 ## Tech Stack 💻
-- Frontend: HTML, CSS, JS , JSON
+- Frontend: HTML, CSS, JS
 - Backend: Firebase
 
 ## Conclusion
